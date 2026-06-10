@@ -125,15 +125,6 @@ DENSERS_CLIP_CKPT_DIR=/path/to/checkpoints \
 bash scripts/train_stage2_densers_clip.sh
 ```
 
-For a quick single-machine smoke run, reduce GPUs, batch size, and epochs:
-
-```bash
-CUDA_VISIBLE_DEVICES=0 \
-NPROC_PER_NODE=1 \
-OUTPUT_DIR=outputs/smoke_densers_clip \
-bash scripts/train_stage2_densers_clip.sh
-```
-
 Default paper-aligned settings:
 
 - Backbone: `DGTRS-CLIP*` with an EVA02-CLIP ViT-L/14 visual encoder.
@@ -144,16 +135,6 @@ Default paper-aligned settings:
 - Schedule: cosine decay with `500` warm-up steps.
 - Training length: `15` epochs.
 - Loss: `L_content + 0.1 * L_context`.
-
-## ✅ Smoke Test
-
-A minimal fixed-batch smoke test was run in the `clip` environment with the `DGTRS-CLIP*` checkpoint. The content distillation loss decreased from `0.1686` to `0.0102` within 12 optimization steps on a single RTX 3090, confirming that the student-teacher loss path and backward pass are functional.
-
-Full AD2D smoke testing additionally requires the DINOv3 checkpoint:
-
-```text
-dinov3_vitl16_pretrain_sat493m-eadcf0ff.pth
-```
 
 ## 📁 Repository Structure
 
