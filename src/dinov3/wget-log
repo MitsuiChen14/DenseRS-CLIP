@@ -1,0 +1,9 @@
+The name is too long, 291 chars total.
+Trying to shorten...
+New name is dinov3_vitl16_dinotxt_vision_head_and_text_encoder-a442d8f5.pth?Policy=eyJTdGF0ZW1lbnQiOlt7InVuaXF1ZV9oYXNoIjoiNHR4dWY5NG84NzZ3OWFlOTNlcXFhYmdvIiwiUmVzb3VyY2UiOiJodHRwczpcL1wvZGlub3YzLmxsYW1hbWV0YS5uZXRcLyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc.
+--2025-09-26 08:02:37--  https://dinov3.llamameta.net/dinov3_vitl16/dinov3_vitl16_dinotxt_vision_head_and_text_encoder-a442d8f5.pth?Policy=eyJTdGF0ZW1lbnQiOlt7InVuaXF1ZV9oYXNoIjoiNHR4dWY5NG84NzZ3OWFlOTNlcXFhYmdvIiwiUmVzb3VyY2UiOiJodHRwczpcL1wvZGlub3YzLmxsYW1hbWV0YS5uZXRcLyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3NTkwNDY1MDN9fX1dfQ__
+Resolving dinov3.llamameta.net (dinov3.llamameta.net)... 3.173.197.75, 3.173.197.50, 3.173.197.99
+Connecting to dinov3.llamameta.net (dinov3.llamameta.net)|3.173.197.75|:443... connected.
+HTTP request sent, awaiting response... 403 Forbidden
+2025-09-26 08:02:37 ERROR 403: Forbidden.
+

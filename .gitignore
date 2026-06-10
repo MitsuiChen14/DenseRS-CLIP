@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+wheels/
+
+# Environments
+.venv/
+venv/
+env/
+.conda/
+
+# IDE
+.vscode/
+.idea/
+
+# Training artifacts
+outputs/
+logs/
+runs/
+work_dir/
+test_result*/
+result_*/
+vis_results*/
+full_vis/
+*.log
+
+# Data and generated metadata
+data/
+metadata/*.npy
+*.npy
+*.npz
+*.jsonl.cache
+
+# Checkpoints and model weights
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+
+# Archives and notebooks
+*.zip
+*.tar
+*.tar.gz
+*.ipynb
+
+# OS
+.DS_Store
+Thumbs.db
