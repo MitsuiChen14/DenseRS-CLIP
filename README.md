@@ -125,6 +125,15 @@ DENSERS_CLIP_CKPT_DIR=/path/to/checkpoints \
 bash scripts/train_stage2_densers_clip.sh
 ```
 
+For a quick single-machine smoke run, reduce GPUs, batch size, and epochs:
+
+```bash
+CUDA_VISIBLE_DEVICES=0 \
+NPROC_PER_NODE=1 \
+OUTPUT_DIR=outputs/smoke_densers_clip \
+bash scripts/train_stage2_densers_clip.sh
+```
+
 Default paper-aligned settings:
 
 - Backbone: `DGTRS-CLIP*` with an EVA02-CLIP ViT-L/14 visual encoder.
