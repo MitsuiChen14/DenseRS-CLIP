@@ -157,7 +157,6 @@ DenseRS-CLIP/
 - `training.main` is the canonical training entry point.
 - `src/training/densers_clip.py` contains the DenseRS-CLIP loss implementation.
 - Teachers and ROI crops are used only during Stage-2 training; inference keeps the original EVA02-CLIP visual encoder architecture.
-- Do not commit datasets, checkpoints, generated metadata, experiment logs, or training outputs.
 
 ## 📚 Citation
 
