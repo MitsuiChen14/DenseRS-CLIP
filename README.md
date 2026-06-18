@@ -7,6 +7,7 @@ Official training code for the paper:
 DenseRS-CLIP adapts remote sensing CLIP models for dense prediction tasks such as region classification, visual grounding, and referring image segmentation. It keeps the deployed model as a standard EVA02-CLIP ViT-L/14 visual encoder, while using weak localization annotations and frozen visual teachers only during Stage-2 training.
 
 Model weights are available on [ModelScope](https://www.modelscope.cn/models/MitsuiChen14/DenseRS-CLIP/files).
+Dataset is available on [ModelScope](https://modelscope.cn/datasets/MitsuiChen14/DenseRS-CLIP-Data/files).
 
 ![DenseRS-CLIP framework](images/densers-clip.png)
 
