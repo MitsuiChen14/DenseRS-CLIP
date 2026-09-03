@@ -162,9 +162,15 @@ DenseRS-CLIP/
 ## 📚 Citation
 
 ```bibtex
-@article{densersclip2026,
-  title={DenseRS-CLIP: Enhancing Dense Feature Representation of Remote Sensing CLIP via Attention-Decoupled Dual-Branch Distillation},
+@ARTICLE{11660468,
   author={Deng, Yupeng and Chen, Weizhi and Chen, Jiansheng and Chen, Jingbo and Xi, Zhihao and Deng, Ligao and Meng, Yu},
-  year={2026}
-}
+  journal={IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing}, 
+  title={DenseRS-CLIP: Enhancing Dense Feature Representation of Remote Sensing CLIP Via Attention-Decoupled Dual-Branch Distillation}, 
+  year={2026},
+  volume={},
+  number={},
+  pages={1-18},
+  keywords={Modeling;Remote sensing;Training;Visualization;Grounding;Location awareness;Annotations;Reconfigurable intelligent surfaces;Context;Visual systems;Remote sensing;vision-language foundation model;dense feature;knowledge distillation;attention decoupling;visual grounding;referring image segmentation},
+  doi={10.1109/JSTARS.2026.3725848}}
+
 ```
